@@ -1,5 +1,3 @@
-# rsconnect::deployApp('/Users/lennonj/GitHub/community-modules/competition/')
-
 library(shiny)
 library(deSolve)
 library(ggplot2)
