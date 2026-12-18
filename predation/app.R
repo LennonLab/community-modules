@@ -1,5 +1,3 @@
-# rsconnect::setAccountInfo(name='jaytlennon', token='F8514597B861B8FD199A346586E3EF58', secret='owstvIzgllZN3hxqTIXzXKOEwB7Mr0ayiPcOus6R')
-# rsconnect::deployApp('/Users/lennonj/GitHub/community-modules/predation/')
 
 library(shiny)
 library(deSolve)
